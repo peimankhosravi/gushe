@@ -1,5 +1,5 @@
 # Gushe
-Web app for exploring the Persian Dastgahs using a hybrid tuning system that combines limit-3 Pythagorean ratios with limit-11 microtones (sori and koron). 
+Web app for exploring the Persian Dastgahs in the context of different tuning systems. 
 
 
 
